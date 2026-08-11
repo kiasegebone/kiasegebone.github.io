@@ -1,68 +1,14 @@
 ### Site Settings ###
 title               : Kanak Das
-description         : 
-baseurl             : ""                     # Change to empty quotes if you are hosting your site at <your-username>.github.io directly
-repository          : kiasegebone/kiasegebone.github.io     # Change to <your-username>/<your-username>.github.io (or remove it if you don't need remote projects)
-remote_theme        : kiasegebone/kiasegebone.github.io
-
-
-### Plugins ###
-plugins:
-  - jemoji
-
-
-### Navbar Settings ###
-nav_exclude:                                            # The following paths are excluded from navbar
-  - pages/projects.html
-  - pages/tags.html
-  - pages/research.html
-  - pages/about.md
-  # - pages/404.html
-  # - pages/index.md
-  - documentation/partials/**                           # For Documentation Only
+description         : PhD student working on program analysis, automated reasoning, and trustworthy AI.
+url                 : https://kanakdas.me
+baseurl             : ""
 
 
 ### Author Info ###
 author:
   name              : Kanak Das
   image             : /assets/kanak.jpg
-#  behance           : your_username
-# dribbble          : your_username
-  email             : kdas006@ucr.edu
-  github            : kanaksad
-  # gitlab            : kanaksad
-  stackoverflow     : 7941480
-  linkedin          : musophobia
-  # facebook          : kangstein
-  # instagram         : __kanak
-  # soundcloud        : kanakdas
-# kaggle            : your_username
-  # medium            : kanakdas
-
-# spotify           : your_username
-  
-# tumblr            : your_username.tumblr.com
-# twitch            : your_username
-#  twitter           : your_username
-# vimeo             : your_username
-# youtube           : your_channel_name
-
-
-### Posts ###
-permalink: /blog/:title
-
-
-### Collections ###
-collections:
-  projects:
-    output: true
-    permalink: /projects/:name
-  elements:                                             # For Documentation Only
-    output: true                                        # For Documentation Only
-
-
-### Disqus ###
-disqus: your-short-name-disqus                          # Your website Shortname on disqus
 
 
 ### Analytics ###
@@ -71,28 +17,13 @@ analytics:
   google:
     tracking_id: G-NTLH5M9JLM
 
-
-### Defaults for collections ###
-defaults:
-  - scope:
-      path: ""
-      type: "projects"
-    values:
-      layout: "page"
-  - scope:                                              # For Documentation Only
-      path: ""                                          # For Documentation Only
-      type: "elements"                                  # For Documentation Only
-    values:                                             # For Documentation Only
-      layout: "element"                                 # For Documentation Only
-  - scope:
-      path: ""
-      type: "posts"
-    values:
-      comments: false                                   # Set to true to enable disqus comments
-
 ### Exclude from processing ###
 exclude:
+  - .gitignore
+  - cv
+  - Gemfile
+  - Gemfile.lock
+  - Makefile
   - README.md
-  - CONTRIBUTING.md
   - LICENSE
   - "*.log"

@@ -1,0 +1,91 @@
+- id: quantitative-verification
+  title: "Beyond the Binary Verdict: Quantitative Neural Network Verification"
+  authors:
+    - Kanak Das
+    - Bor-Yuh Evan Chang
+    - Sasa Misailovic
+    - Gagandeep Singh
+    - Manu Sridharan
+  venue_short: Manuscript
+  year: 2026
+  status: Manuscript under review
+  primary: true
+  topics:
+    - Neural network verification
+    - Quantitative verification
+    - Abstract interpretation
+  summary: >-
+    We study a quantitative formulation of neural network verification that
+    goes beyond a binary robustness verdict by quantifying violating inputs
+    and examining what richer verification questions can enable.
+
+- id: proof-sharing
+  title: Uncovering the Limits of Proof Sharing for Neural Networks
+  authors:
+    - Kanak Das
+    - Shubham Ugare
+    - Bor-Yuh Evan Chang
+    - Sasa Misailovic
+    - Gagandeep Singh
+    - Manu Sridharan
+  venue: 33rd Static Analysis Symposium (SAS 2026)
+  venue_short: SAS 2026
+  year: 2026
+  status: Preprint
+  primary: true
+  topics:
+    - Neural network verification
+    - Abstract interpretation
+    - Proof sharing
+  summary: >-
+    We systematically study the limits of proof sharing for neural network
+    verification, use jointly stable neurons to explain when template reuse is
+    likely to help, and introduce an automatic procedure for deciding whether,
+    where, and how to reuse templates.
+  links:
+    paper: /assets/papers/proof-sharing-sas2026-preprint.pdf
+    artifact: https://doi.org/10.5281/zenodo.21314767
+
+- id: taint-typing
+  title: Practical Type-Based Taint Checking and Inference
+  authors:
+    - Nima Karimipour
+    - Kanak Das
+    - Manu Sridharan
+    - Behnaz Hassanshahi
+  venue: 39th European Conference on Object-Oriented Programming (ECOOP 2025)
+  venue_short: ECOOP 2025
+  year: 2025
+  primary: true
+  topics:
+    - Static analysis
+    - Taint analysis
+    - Pluggable type systems
+  summary: >-
+    TaintTyper combines a practical type-based taint checker with annotation
+    inference, enabling modular and efficient checking on large Java programs.
+  links:
+    paper: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ECOOP.2025.18
+    extended: https://arxiv.org/abs/2504.18529
+    code: https://github.com/ucr-riple/TaintTyper
+    artifact: https://doi.org/10.5281/zenodo.15301001
+
+- id: androcap
+  title: An Integrated Inspection and Visualization Tool for Accurate Android Collusive Malware Detection
+  authors:
+    - Ajoy Das
+    - Kanak Das
+    - Md. Shohrab Hossain
+  venue: 7th International Conference on Networking, Systems and Security (NSysS 2020)
+  venue_short: NSysS 2020
+  year: 2020
+  primary: true
+  topics:
+    - Android security
+    - Static analysis
+    - Malware detection
+  summary: >-
+    AndroCap combines Android inter-component communication analysis with
+    visualization to inspect potential collusive behavior across applications.
+  links:
+    paper: https://doi.org/10.1145/3428363.3428376

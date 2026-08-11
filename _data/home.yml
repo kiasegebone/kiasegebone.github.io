@@ -1,0 +1,79 @@
+profile:
+  name: Kanak Das
+  role: PhD student in Computer Science
+  affiliation: University of California, Riverside
+  affiliation_url: https://www.ucr.edu/
+  advisor: Manu Sridharan
+  advisor_url: https://manu.sridharan.net/
+  introduction: >-
+    I work on program analysis and verification techniques for software and
+    neural networks. My current research explores how neural network verification
+    can become more efficient and informative. Before my PhD, I worked in
+    industry building static analysis tools for software developers.
+
+social:
+  - label: GitHub
+    url: https://github.com/kanaksad
+    icon: fab fa-github
+    color: 333333
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/musophobia
+    icon: fab fa-linkedin-in
+    color: 007bb5
+  - label: Email
+    url: mailto:kdas006@ucr.edu
+    icon: fas fa-envelope
+    color: db4437
+
+experience:
+  - organization: University of California, Riverside
+    role: PhD student
+    period: September 2022 — present
+    summary: >-
+      Research on neural network verification, program analysis, and type-based
+      checking.
+
+  - organization: Amazon Web Services
+    role: Applied Scientist Intern
+    period: Summer 2025
+    summary: >-
+      Worked on automated reasoning for exceptional sequence information in
+      inter-service communication.
+
+  - organization: OpenRefactory, Inc.
+    role: Software Engineer and Lead Software Engineer
+    period: June 2019 — August 2022
+    summary: >-
+      Built developer tools using static analysis, including checkers and
+      analysis infrastructure for Java, Python, and TypeScript.
+
+activities:
+  - title: Teaching
+    items:
+      - name: Principles of Programming Languages
+        context: Graduate Teaching Assistant, UC Riverside
+        period: Fall 2023 and Winter 2026
+      - name: Advanced Software Testing and Analysis
+        context: Graduate Teaching Assistant, UC Riverside
+        period: Winter 2024
+
+  - title: Honors
+    items:
+      - name: Outstanding Teaching Assistant Award
+        context: UC Riverside
+        period: 2024
+      - name: Dean's Distinguished Fellowship
+        context: UC Riverside
+        period: 2022
+      - name: National Champion
+        context: Bangladesh Chemistry Olympiad
+        period: 2014
+
+  - title: Service
+    items:
+      - name: Artifact Evaluation Committees
+        context: PLDI, CAV, ASE, and ISSTA
+        period: 2026
+      - name: Student Volunteer
+        context: POPL 2025 and SPLASH 2024
+        period:

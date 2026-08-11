@@ -1,3 +1,284 @@
 ---
 ---
-@import "portfolYOU";
+@charset "utf-8";
+
+$primary: #0069d9;
+$secondary: #6c757d;
+
+html {
+  padding-left: calc(100vw - 100%);
+}
+
+body {
+  color: #25282b;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.97rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.site-main {
+  max-width: 960px;
+  padding-bottom: 5rem;
+  padding-top: 2rem;
+}
+
+a {
+  color: $primary;
+
+  &:hover {
+    color: #0056b3;
+  }
+
+  &:focus-visible {
+    border-radius: 2px;
+    outline: 3px solid rgba(0, 105, 217, 0.35);
+    outline-offset: 3px;
+  }
+}
+
+.btn-outline-primary {
+  border-color: $primary;
+  color: $primary;
+
+  &:hover {
+    background-color: $primary;
+    border-color: $primary;
+    color: white;
+  }
+}
+
+.portrait {
+  height: 200px;
+  width: 200px;
+}
+
+.circle-image {
+  border-radius: 50%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  width: 100%;
+}
+
+.hero-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 1rem 0 0.75rem;
+}
+
+.hero {
+  padding: 2.5rem 0 5rem;
+}
+
+.hero-content {
+  max-width: 520px;
+}
+
+.profile-line {
+  line-height: 1.55;
+}
+
+.profile-summary {
+  line-height: 1.7;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 520px;
+}
+
+.home-section-title {
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 2rem;
+}
+
+.home-section {
+  border-top: 1px solid #e6e9ec;
+  padding: 3.5rem 0;
+}
+
+.home-item-title {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.background-role {
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.background-organization {
+  color: #3f464d;
+  font-size: 0.94rem;
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 0.2rem 0 0.65rem;
+}
+
+.home-meta {
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.publication {
+  padding: 0 0 1.35rem;
+}
+
+.publication + .publication {
+  padding-top: 1.35rem;
+}
+
+.publication-venue {
+  color: #5f6871 !important;
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.55;
+  margin: 0 0 0.35rem;
+}
+
+.publication-title {
+  font-size: 1.16rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0 0 0.45rem;
+}
+
+.publication-authors {
+  font-size: 0.94rem;
+  line-height: 1.6;
+  margin-bottom: 0.55rem;
+}
+
+.publication-summary {
+  line-height: 1.7;
+  margin-bottom: 0.85rem;
+}
+
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  a {
+    border: 1px solid #cbd7e2;
+    border-radius: 999px;
+    display: inline-flex;
+    font-size: 0.84rem;
+    font-weight: 500;
+    line-height: 1;
+    padding: 0.48rem 0.72rem;
+    text-decoration: none;
+
+    &:hover {
+      background: rgba(0, 105, 217, 0.06);
+      border-color: #9db8d2;
+    }
+  }
+}
+
+.background-list {
+  row-gap: 2rem;
+}
+
+.background-entry {
+  padding-right: 2.5rem;
+}
+
+.background-period {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  margin: 0 0 0.4rem;
+}
+
+.background-summary {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  margin: 0;
+  max-width: 720px;
+}
+
+.social {
+  color: $secondary;
+  text-decoration: none !important;
+
+  &:hover,
+  &:focus {
+    color: var(--social-color);
+  }
+}
+
+.profile-links {
+  display: flex;
+  font-size: 1.5rem;
+  gap: 0.25rem;
+  justify-content: center;
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+
+  .social {
+    align-items: center;
+    border-radius: 50%;
+    display: inline-flex;
+    height: 44px;
+    justify-content: center;
+    width: 44px;
+  }
+}
+
+.not-found {
+  margin: 16vh auto;
+  max-width: 34rem;
+}
+
+.not-found-code {
+  font-size: clamp(4rem, 15vw, 8rem);
+  font-weight: 600;
+  line-height: 1;
+}
+
+@media (max-width: 575.98px) {
+  body {
+    font-size: 0.94rem;
+  }
+
+  .site-main {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+    padding-top: 1rem;
+  }
+
+  .hero {
+    padding: 2rem 0 4rem;
+  }
+
+  .portrait {
+    height: 170px;
+    width: 170px;
+  }
+
+  .home-section {
+    padding: 3rem 0;
+  }
+
+  .home-section-title {
+    font-size: 1.4rem;
+    margin-bottom: 1.65rem;
+  }
+
+  .publication-title {
+    font-size: 1.08rem;
+  }
+
+  .background-entry {
+    padding-right: 15px;
+  }
+}

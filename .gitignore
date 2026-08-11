@@ -1,9 +1,15 @@
-# Ruby Gems
+# Generated files
+_site/
+.jekyll-cache/
+.sass-cache/
+
+# Local system files
+.DS_Store
+
+# Ruby gems
 *.gem
-_site/**/*
-_site/**/*.html
-_site/**/*.lock
-# Design Files
+Gemfile.lock.*
+
+# Design files
 *.psd
 *.ai
-Gemfile.lock
